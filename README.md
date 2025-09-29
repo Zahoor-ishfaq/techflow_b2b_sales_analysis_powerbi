@@ -110,7 +110,7 @@ This project demonstrates end-to-end business analytics capabilities—from data
 **Data Transformation Steps:**
 1. ✅ Removed unnecessary columns for performance optimization
 2. ✅ Handled null values across all tables
-3. ✅ Standardized date formatting (YYYY-MM-DD)
+3. ✅ Standardized date formatting 
 4. ✅ Created calculated columns (Customer Lifetime Value, Order Frequency, Profit Margin)
 5. ✅ Built relationships between fact and dimension tables
 
@@ -179,7 +179,6 @@ Business:
 
 Stakeholder communication
 Strategic recommendation development
-ROI calculation and business case building
 Cross-functional problem-solving
 
 Domain:
@@ -199,4 +198,3 @@ Email: zahoor.ishfaaq@gmail.com
 This project uses synthetic data generated for portfolio demonstration purposes. All business scenarios are simulated.
 
 ⭐ If you found this project insightful, please consider starring the repository!
-Currently seeking entry-level Data Analyst opportunities—let's connect!
