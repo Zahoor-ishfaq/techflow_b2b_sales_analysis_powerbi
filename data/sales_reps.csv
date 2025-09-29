@@ -1,0 +1,13 @@
+rep_id,rep_name,hire_date,territory,performance_rating,annual_target_sar,experience_years,is_active
+1,Rep_1,9/8/2023,Southern Region,Excellent,14430594.91,11,1
+2,Rep_2,12/2/2018,Western Region,Average,3584344.39,8,1
+3,Rep_3,1/28/2018,Eastern Region,Good,7713846.75,7,1
+4,Rep_4,11/7/2023,Riyadh Region,Average,1893332.03,10,1
+5,Rep_5,12/20/2023,Eastern Region,Good,7694195.73,7,1
+6,Rep_6,2/27/2020,Riyadh Region,Average,6764816.83,6,1
+7,Rep_7,3/9/2019,Eastern Region,Poor,3260307.62,11,1
+8,Rep_8,10/31/2018,Riyadh Region,Excellent,12101358.97,13,1
+9,Rep_9,12/14/2019,Eastern Region,Average,3129058.57,7,1
+10,Rep_10,1/2/2023,Western Region,Poor,3165993,7,1
+11,Rep_11,6/11/2019,Riyadh Region,Average,3344157.06,7,1
+12,Rep_12,10/1/2023,Riyadh Region,Good,5084924.67,4,0

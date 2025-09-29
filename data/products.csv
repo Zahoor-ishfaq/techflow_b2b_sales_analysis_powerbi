@@ -1,0 +1,201 @@
+product_id,product_name,category,subcategory,brand,unit_price_sar,cost_price_sar,profit_margin,stock_quantity,is_active,launch_date
+1,Hikvision Access Control Enterprise,Security Systems,Alarm System,Axis,2219.66,1365.82,62.52,119,1,11/4/2020
+2,Samsung Device A Business,Audio Visual,Unit Y,Sony,1330.04,832,59.86,31,1,8/19/2022
+3,Panasonic System X Enterprise,Audio Visual,Device A,LG,724.52,528.55,37.08,177,1,12/4/2022
+4,Sony Device B Standard,Audio Visual,System X,Panasonic,1899.05,1385.96,37.02,344,1,9/12/2020
+5,LG Device A Business,Audio Visual,Unit Y,LG,1956.59,1329.98,47.11,97,1,11/12/2021
+6,Sony Device A Business,Audio Visual,Device A,LG,2922.35,2286,27.84,335,1,11/29/2021
+7,Panasonic System X Business,Audio Visual,Unit Y,Sony,1927.8,1167.25,65.16,375,1,4/28/2022
+8,Sony System X Business,Storage Solutions,Unit Y,LG,2747.55,1731.77,58.66,44,1,3/28/2022
+9,Lenovo All-in-One PC Enterprise,Computers & Laptops,All-in-One PC,HP,7686.16,5382.61,42.8,104,1,3/25/2021
+10,HP Switch Pro,Networking Equipment,Switch,HP,5515.91,4033.61,36.75,166,1,4/29/2022
+11,Samsung Unit Y Business,Mobile Devices,Device B,Panasonic,1852.79,1431.4,29.44,381,1,10/6/2021
+12,Bosch IP Camera Standard,Security Systems,IP Camera,Bosch,3708.25,2709.67,36.85,189,1,8/22/2021
+13,Ubiquiti Access Point Standard,Networking Equipment,Access Point,Cisco,14773.4,9409.08,57.01,357,1,9/1/2021
+14,LG Device A Business,Storage Solutions,Device A,LG,2352.7,1839.32,27.91,468,1,10/16/2023
+15,Ubiquiti Switch Enterprise,Networking Equipment,Firewall,HP,12781.57,8501.18,50.35,28,1,7/21/2021
+16,Cisco Switch Standard,Networking Equipment,Router,HP,5188.27,3680.5,40.97,16,1,9/25/2022
+17,Panasonic Device A Business,Storage Solutions,Device A,Sony,2808.13,1727.66,62.54,157,0,11/20/2020
+18,Cisco Access Point Business,Networking Equipment,Router,Ubiquiti,8878.45,6140.55,44.59,133,1,1/28/2020
+19,Dahua IP Camera Pro,Security Systems,Alarm System,Bosch,1956.46,1401.4,39.61,44,1,12/21/2022
+20,Panasonic System X Pro,Audio Visual,System X,Samsung,2094.43,1386.55,51.05,288,1,11/24/2022
+21,Panasonic System X Enterprise,Mobile Devices,Device B,Samsung,1472.19,990.88,48.57,377,1,3/13/2023
+22,Sony System X Pro,Storage Solutions,Device A,Panasonic,1271.3,1001.02,27,237,1,10/9/2021
+23,Samsung Unit Y Business,Audio Visual,Device B,LG,2539.2,1576.78,61.04,383,1,9/6/2022
+24,Panasonic Device A Pro,Audio Visual,Device B,LG,502.95,311.75,61.33,47,1,12/15/2021
+25,Panasonic Unit Y Business,Mobile Devices,Device B,Samsung,2122.29,1437.73,47.61,47,1,6/13/2020
+26,Sony Unit Y Standard,Audio Visual,System X,LG,2587.48,1967.53,31.51,141,1,10/9/2022
+27,Ubiquiti Router Business,Networking Equipment,Switch,TP-Link,3632.68,2816.07,29,27,1,6/22/2023
+28,TP-Link Access Point Standard,Networking Equipment,Firewall,TP-Link,2834.62,2058.11,37.73,138,1,5/25/2022
+29,Samsung Unit Y Business,Audio Visual,Device B,Panasonic,2424.89,1820.24,33.22,471,1,4/2/2022
+30,Panasonic Device A Pro,Audio Visual,System X,Panasonic,2893.49,2248.35,28.69,425,1,2/9/2023
+31,LG Device B Standard,Mobile Devices,Device A,Sony,2525.63,1654.47,52.65,328,1,3/4/2021
+32,Bosch Alarm System Pro,Security Systems,Alarm System,Axis,1406.55,1093.91,28.58,431,1,12/28/2020
+33,LG Device B Business,Audio Visual,Device B,Panasonic,2301.87,1789.42,28.64,102,1,10/22/2020
+34,Lenovo Business Laptop Pro,Computers & Laptops,Business Laptop,HP,5404.48,3953.03,36.72,302,1,10/31/2020
+35,ASUS All-in-One PC Pro,Computers & Laptops,All-in-One PC,Lenovo,4282.54,3134.49,36.63,230,1,2/28/2022
+36,Lenovo Workstation Pro,Computers & Laptops,Business Laptop,HP,1551.52,989.91,56.73,25,1,6/23/2021
+37,Bosch NVR System Enterprise,Security Systems,Alarm System,Hikvision,2386.74,1749.83,36.4,323,1,8/20/2020
+38,Samsung Unit Y Business,Audio Visual,System X,Panasonic,2077.07,1539.11,34.95,253,0,7/11/2021
+39,Panasonic System X Business,Mobile Devices,Device B,LG,1471.36,1010.32,45.63,378,1,3/18/2023
+40,Dell Business Laptop Business,Computers & Laptops,Business Laptop,ASUS,5507.75,3570.78,54.25,16,1,8/23/2022
+41,Samsung Device A Standard,Audio Visual,Device A,Samsung,2324.3,1486.02,56.41,23,1,3/13/2020
+42,LG Unit Y Standard,Storage Solutions,Unit Y,Panasonic,1860.33,1386.88,34.14,405,1,11/28/2020
+43,Sony System X Standard,Audio Visual,System X,Samsung,1964.49,1546.95,26.99,88,1,10/28/2022
+44,Dell Desktop PC Pro,Computers & Laptops,Desktop PC,HP,6409.98,4026.46,59.2,139,1,10/30/2021
+45,Samsung Device B Pro,Audio Visual,Device B,Panasonic,2777.58,2192.4,26.69,166,1,7/11/2023
+46,LG Device B Standard,Audio Visual,Device B,Samsung,797.64,553.59,44.09,145,1,8/18/2023
+47,Axis Alarm System Enterprise,Security Systems,Alarm System,Bosch,2596.88,1840.06,41.13,315,1,1/28/2021
+48,Samsung Device A Enterprise,Audio Visual,Device B,Panasonic,1297.32,1018.4,27.39,268,1,4/25/2023
+49,Panasonic Unit Y Pro,Printers & Scanners,Unit Y,LG,774.76,533.41,45.25,85,1,2/26/2020
+50,Dahua Access Control Standard,Security Systems,IP Camera,Axis,1970.4,1469.21,34.11,246,1,8/10/2020
+51,Samsung Device A Standard,Printers & Scanners,Unit Y,Panasonic,1800.32,1269.39,41.83,498,1,9/19/2023
+52,Lenovo Business Laptop Standard,Computers & Laptops,All-in-One PC,ASUS,4792.83,3623.95,32.25,432,1,3/27/2021
+53,TP-Link Switch Pro,Networking Equipment,Router,TP-Link,13165.43,10213.11,28.91,229,1,9/20/2021
+54,Ubiquiti Router Business,Networking Equipment,Access Point,TP-Link,8812.35,6444.98,36.73,402,0,8/21/2021
+55,HP All-in-One PC Business,Computers & Laptops,All-in-One PC,ASUS,6521.38,5002.97,30.35,60,1,9/7/2022
+56,Samsung Device B Business,Audio Visual,Device B,Panasonic,791.79,609.58,29.89,268,1,6/21/2020
+57,Ubiquiti Access Point Enterprise,Networking Equipment,Switch,Ubiquiti,9270.13,7025.95,31.94,338,1,3/2/2020
+58,ASUS Desktop PC Business,Computers & Laptops,All-in-One PC,ASUS,3507.47,2597.64,35.03,61,1,12/28/2021
+59,Lenovo All-in-One PC Enterprise,Computers & Laptops,Desktop PC,Lenovo,3139.76,2172.22,44.54,350,1,2/3/2023
+60,HP All-in-One PC Enterprise,Computers & Laptops,Desktop PC,Dell,6578.53,5038.94,30.55,219,1,2/12/2020
+61,LG Unit Y Pro,Storage Solutions,Unit Y,Panasonic,2885.36,1830.99,57.58,223,1,11/13/2023
+62,Sony Device B Enterprise,Audio Visual,Device A,Samsung,1869.8,1198.21,56.05,247,1,8/17/2021
+63,Sony System X Business,Mobile Devices,Device B,LG,371.94,272.03,36.73,303,1,4/26/2023
+64,Samsung Device A Business,Audio Visual,Unit Y,Samsung,1057.09,742.33,42.4,496,1,12/9/2021
+65,LG Device A Enterprise,Mobile Devices,Unit Y,Sony,476.23,297.82,59.91,128,1,8/6/2020
+66,Lenovo Workstation Pro,Computers & Laptops,Workstation,Dell,7328.95,5849.87,25.28,85,1,8/15/2023
+67,Cisco Router Standard,Networking Equipment,Access Point,Cisco,3097.76,2127.4,45.61,456,0,3/6/2021
+68,HP Business Laptop Pro,Computers & Laptops,Business Laptop,Dell,2637.28,2067.92,27.53,326,0,11/12/2023
+69,Samsung Device B Business,Storage Solutions,Device B,Sony,617.64,388.32,59.06,208,1,1/17/2023
+70,TP-Link Access Point Pro,Networking Equipment,Switch,Ubiquiti,10512.21,7053.05,49.04,87,1,12/9/2023
+71,Sony Device B Pro,Audio Visual,Device B,Panasonic,1555.78,1025.42,51.72,14,1,11/24/2022
+72,Panasonic Device A Enterprise,Audio Visual,Unit Y,Sony,1780.26,1325.04,34.36,227,1,5/11/2023
+73,Sony Device B Pro,Mobile Devices,System X,Sony,893.26,646.05,38.26,285,1,12/4/2023
+74,Bosch Access Control Enterprise,Security Systems,NVR System,Bosch,3602.18,2699.14,33.46,195,1,7/1/2022
+75,Dell Desktop PC Standard,Computers & Laptops,All-in-One PC,ASUS,4877.29,3358.91,45.2,334,1,10/11/2020
+76,TP-Link Firewall Pro,Networking Equipment,Access Point,HP,1304.26,1014.43,28.57,75,1,5/24/2020
+77,Hikvision IP Camera Pro,Security Systems,Access Control,Axis,2903.41,1893.42,53.34,246,0,5/2/2021
+78,TP-Link Switch Standard,Networking Equipment,Router,TP-Link,9743.79,5915.16,64.73,330,1,12/26/2020
+79,HP Desktop PC Pro,Computers & Laptops,Workstation,ASUS,5639.55,4149.25,35.92,410,1,7/31/2021
+80,Panasonic System X Business,Audio Visual,System X,Samsung,946.55,680.73,39.05,281,1,9/19/2021
+81,Sony Device B Standard,Mobile Devices,Unit Y,LG,518.35,328.79,57.66,333,1,1/7/2020
+82,Panasonic System X Standard,Audio Visual,Device B,Sony,1804.37,1366.12,32.08,50,1,11/11/2021
+83,Samsung Device A Business,Mobile Devices,Unit Y,LG,2353.58,1798.28,30.88,57,0,4/2/2022
+84,Ubiquiti Switch Pro,Networking Equipment,Firewall,Ubiquiti,8014.74,5023.44,59.55,244,1,8/6/2023
+85,LG Device A Pro,Mobile Devices,System X,LG,1373.86,898.49,52.91,459,1,7/24/2022
+86,Lenovo All-in-One PC Pro,Computers & Laptops,Business Laptop,Lenovo,6083.05,4544.78,33.85,401,1,12/29/2021
+87,Lenovo Workstation Pro,Computers & Laptops,Business Laptop,HP,3123.16,1957.91,59.51,247,1,6/26/2020
+88,ASUS Workstation Pro,Computers & Laptops,All-in-One PC,Lenovo,5550.22,3415.7,62.49,440,1,12/9/2021
+89,Dell Desktop PC Business,Computers & Laptops,Workstation,Lenovo,6030.44,4296.37,40.36,25,1,6/5/2022
+90,LG Unit Y Enterprise,Mobile Devices,Device A,Sony,1654.91,1224.15,35.19,15,1,7/20/2023
+91,LG System X Standard,Printers & Scanners,Device A,LG,1827.25,1144.22,59.69,99,1,6/16/2023
+92,ASUS All-in-One PC Pro,Computers & Laptops,Business Laptop,HP,7567.36,5873.66,28.84,65,1,7/14/2021
+93,Panasonic Device B Standard,Mobile Devices,Device B,Panasonic,862.97,619.88,39.22,39,0,12/22/2022
+94,Samsung System X Standard,Audio Visual,Unit Y,Sony,2208.09,1750.93,26.11,178,1,12/15/2022
+95,TP-Link Access Point Standard,Networking Equipment,Access Point,TP-Link,1490.91,1088.72,36.94,483,1,10/20/2023
+96,LG Device B Enterprise,Audio Visual,Unit Y,Panasonic,377.8,280.69,34.6,141,1,4/3/2021
+97,LG Device A Enterprise,Storage Solutions,Unit Y,Panasonic,2277.65,1538.99,48,222,1,12/10/2020
+98,Samsung Device B Business,Printers & Scanners,Device A,Panasonic,1728.53,1159.85,49.03,257,1,4/11/2021
+99,Hikvision IP Camera Business,Security Systems,Access Control,Hikvision,1967.24,1313.57,49.76,347,0,1/15/2023
+100,HP Router Business,Networking Equipment,Firewall,Ubiquiti,2973.13,2345.61,26.75,238,1,8/7/2022
+101,Sony System X Standard,Audio Visual,Device A,LG,2008.57,1511.83,32.86,318,1,7/28/2023
+102,HP Access Point Pro,Networking Equipment,Firewall,Ubiquiti,9288.05,7300.05,27.23,434,1,11/10/2022
+103,LG Device B Standard,Storage Solutions,Device A,Samsung,2901.5,2202.3,31.75,458,1,3/31/2021
+104,Sony Device A Pro,Printers & Scanners,Unit Y,Panasonic,2109.02,1611.59,30.87,92,1,10/4/2021
+105,Ubiquiti Access Point Business,Networking Equipment,Access Point,TP-Link,3473.02,2713.44,27.99,418,1,2/13/2021
+106,Dell Desktop PC Standard,Computers & Laptops,All-in-One PC,ASUS,2507.25,1628.42,53.97,262,1,9/17/2020
+107,LG System X Pro,Audio Visual,Unit Y,Panasonic,2773.91,2194.83,26.38,229,1,4/19/2022
+108,HP Access Point Business,Networking Equipment,Router,TP-Link,1307.35,857.53,52.46,257,1,12/30/2022
+109,Sony Device A Enterprise,Storage Solutions,Device A,Sony,2589.21,1683.77,53.78,33,1,2/6/2021
+110,Cisco Router Enterprise,Networking Equipment,Router,HP,10698.37,7039.22,51.98,413,1,5/31/2022
+111,Bosch IP Camera Pro,Security Systems,NVR System,Hikvision,1865.16,1251.01,49.09,452,1,12/26/2022
+112,Sony Device B Enterprise,Audio Visual,Unit Y,Samsung,1813.45,1379.52,31.46,348,0,6/1/2020
+113,Sony Unit Y Pro,Audio Visual,Unit Y,Samsung,897.36,607.68,47.67,155,1,12/11/2022
+114,Lenovo All-in-One PC Enterprise,Computers & Laptops,All-in-One PC,HP,7115.69,4304.86,65.29,252,1,10/10/2023
+115,Sony Unit Y Business,Mobile Devices,Device A,Samsung,2797.45,1993.36,40.34,189,1,1/27/2021
+116,Samsung Device B Business,Mobile Devices,Device B,LG,2239.72,1676.08,33.63,485,1,6/6/2020
+117,Lenovo Business Laptop Enterprise,Computers & Laptops,Workstation,ASUS,7710.79,5572.61,38.37,264,1,11/21/2022
+118,LG Device A Business,Storage Solutions,Device B,Samsung,889.68,544.14,63.5,450,1,9/1/2020
+119,Hikvision Access Control Standard,Security Systems,IP Camera,Axis,4497.81,2907.22,54.71,81,1,10/25/2020
+120,LG Unit Y Business,Printers & Scanners,System X,Panasonic,2937.45,2347.23,25.15,320,0,2/22/2020
+121,Cisco Router Enterprise,Networking Equipment,Switch,HP,13006.21,10168.71,27.9,101,1,5/3/2021
+122,Panasonic Unit Y Pro,Audio Visual,System X,Samsung,822.87,559.5,47.07,135,1,2/25/2021
+123,Sony Unit Y Standard,Storage Solutions,Device A,Panasonic,2233.73,1467.01,52.26,347,1,9/25/2020
+124,Samsung Unit Y Enterprise,Audio Visual,Device A,Sony,2531.3,1773.52,42.73,342,1,6/1/2021
+125,Samsung Device B Enterprise,Audio Visual,System X,Panasonic,2113.12,1465.36,44.2,343,1,8/19/2022
+126,ASUS Business Laptop Enterprise,Computers & Laptops,Desktop PC,Lenovo,4455.63,3079.17,44.7,154,1,10/12/2020
+127,Dell Desktop PC Standard,Computers & Laptops,All-in-One PC,HP,4814.99,2957.99,62.78,301,1,9/19/2021
+128,HP All-in-One PC Business,Computers & Laptops,Desktop PC,HP,5267.86,3577.63,47.24,194,1,11/16/2021
+129,Samsung Unit Y Business,Storage Solutions,System X,Panasonic,2925.3,1841.55,58.85,137,1,1/3/2022
+130,Sony Device B Business,Audio Visual,Device A,LG,2113.07,1603.23,31.8,37,1,9/14/2022
+131,Hikvision Access Control Pro,Security Systems,Alarm System,Hikvision,1247.82,990.76,25.95,361,1,9/6/2021
+132,LG System X Standard,Storage Solutions,Device B,Sony,2337.24,1720.67,35.83,118,1,10/23/2023
+133,Lenovo Workstation Standard,Computers & Laptops,Workstation,Dell,6869.9,5493.75,25.05,218,1,8/26/2020
+134,Lenovo Workstation Enterprise,Computers & Laptops,All-in-One PC,Lenovo,6558.62,4360.1,50.42,261,0,11/24/2020
+135,HP Desktop PC Pro,Computers & Laptops,All-in-One PC,HP,3606.41,2705.27,33.31,292,0,1/31/2020
+136,HP Desktop PC Standard,Computers & Laptops,All-in-One PC,ASUS,2930,2111.87,38.74,295,1,4/30/2021
+137,Samsung Device A Pro,Mobile Devices,Unit Y,Samsung,840.66,558.47,50.53,264,1,2/9/2022
+138,Ubiquiti Access Point Business,Networking Equipment,Access Point,HP,4106.71,2713.19,51.36,210,1,1/31/2022
+139,HP Business Laptop Standard,Computers & Laptops,Workstation,Dell,6534.13,4192.89,55.84,374,1,7/14/2023
+140,ASUS Business Laptop Enterprise,Computers & Laptops,Business Laptop,Lenovo,6938.14,5073.97,36.74,239,0,10/8/2022
+141,Sony Device B Pro,Printers & Scanners,System X,LG,1524.38,957.55,59.2,146,1,5/24/2022
+142,LG Unit Y Business,Storage Solutions,Device A,Sony,1113.91,782.12,42.42,48,1,9/5/2023
+143,ASUS Desktop PC Pro,Computers & Laptops,Desktop PC,ASUS,5860.96,4221.87,38.82,492,1,12/10/2023
+144,Cisco Firewall Standard,Networking Equipment,Switch,HP,10374.46,8056.39,28.77,334,1,8/12/2023
+145,LG Device A Enterprise,Audio Visual,Device A,LG,2566.9,1794.18,43.07,162,0,6/5/2022
+146,Sony Device B Business,Audio Visual,Device B,Samsung,2998.41,1882.08,59.31,182,1,6/8/2020
+147,Lenovo All-in-One PC Pro,Computers & Laptops,All-in-One PC,HP,5983.59,3686.34,62.32,400,1,4/22/2022
+148,Ubiquiti Access Point Standard,Networking Equipment,Firewall,Cisco,8308.63,5706,45.61,82,1,6/20/2023
+149,ASUS All-in-One PC Business,Computers & Laptops,Business Laptop,Dell,2181.82,1506.06,44.87,224,1,11/14/2022
+150,HP Workstation Standard,Computers & Laptops,All-in-One PC,Lenovo,7236,5317.05,36.09,67,1,3/14/2023
+151,Samsung Unit Y Enterprise,Printers & Scanners,System X,Samsung,336.12,222.25,51.23,397,1,9/6/2020
+152,Cisco Switch Standard,Networking Equipment,Router,HP,13876.24,8549.32,62.31,489,0,1/1/2020
+153,LG Device B Business,Mobile Devices,System X,Samsung,1686.19,1024.96,64.51,153,1,10/28/2020
+154,Samsung Device A Standard,Mobile Devices,Unit Y,Samsung,515.4,311,65.72,153,1,9/16/2023
+155,Lenovo Workstation Enterprise,Computers & Laptops,Business Laptop,ASUS,4743.38,3081.36,53.94,477,1,7/12/2021
+156,Dahua Access Control Pro,Security Systems,Access Control,Dahua,1947.97,1531.67,27.18,427,1,3/1/2022
+157,HP All-in-One PC Pro,Computers & Laptops,All-in-One PC,HP,5756.75,4219.52,36.43,459,1,11/3/2022
+158,Samsung Device A Pro,Mobile Devices,Unit Y,Sony,1043.36,763.54,36.65,470,1,12/5/2021
+159,HP Desktop PC Pro,Computers & Laptops,All-in-One PC,HP,5721.62,3691.39,55,363,1,3/6/2020
+160,Sony Unit Y Pro,Printers & Scanners,Device A,Samsung,2952,2216.06,33.21,95,1,8/14/2020
+161,Samsung System X Standard,Printers & Scanners,Unit Y,Samsung,579.6,395.92,46.39,252,0,7/29/2022
+162,Panasonic Device B Pro,Audio Visual,Unit Y,Panasonic,1912.24,1528.82,25.08,294,1,3/20/2022
+163,ASUS All-in-One PC Pro,Computers & Laptops,Workstation,HP,7083.83,5624.69,25.94,406,1,10/7/2021
+164,ASUS Workstation Enterprise,Computers & Laptops,Business Laptop,HP,3879.31,2568.26,51.05,263,1,10/25/2022
+165,Samsung Device A Enterprise,Mobile Devices,Device B,Sony,2829.27,1735.96,62.98,259,1,6/26/2021
+166,Ubiquiti Access Point Standard,Networking Equipment,Access Point,HP,6825.55,4626.59,47.53,381,1,2/17/2023
+167,Dahua NVR System Pro,Security Systems,IP Camera,Dahua,3868.85,2882.36,34.23,130,1,3/11/2022
+168,Sony Unit Y Business,Audio Visual,System X,LG,2661.85,1758.29,51.39,433,0,2/9/2021
+169,Dahua Alarm System Business,Security Systems,Access Control,Axis,4736.93,3428.7,38.16,14,1,6/26/2022
+170,Sony Device A Enterprise,Storage Solutions,Device A,LG,2323.26,1748.37,32.88,64,1,9/5/2020
+171,Cisco Access Point Business,Networking Equipment,Switch,HP,12771.1,8627.99,48.02,455,1,9/7/2021
+172,Dahua IP Camera Business,Security Systems,NVR System,Bosch,1566.01,1228.43,27.48,180,1,9/7/2022
+173,Panasonic System X Business,Printers & Scanners,System X,Panasonic,491.52,354.89,38.5,333,1,7/3/2022
+174,Sony Device B Pro,Printers & Scanners,Unit Y,Samsung,1131.04,766.19,47.62,179,1,10/31/2022
+175,TP-Link Switch Pro,Networking Equipment,Switch,HP,6539.13,5110.73,27.95,418,1,11/17/2022
+176,ASUS Desktop PC Enterprise,Computers & Laptops,All-in-One PC,Lenovo,4741.29,3715.47,27.61,22,1,9/15/2020
+177,ASUS Desktop PC Standard,Computers & Laptops,Desktop PC,HP,3685.96,2633.69,39.95,99,1,8/11/2020
+178,Axis IP Camera Pro,Security Systems,Access Control,Hikvision,4025.46,2438.53,65.08,157,1,6/29/2022
+179,Cisco Switch Business,Networking Equipment,Access Point,HP,14508.44,9169.68,58.22,115,1,8/19/2020
+180,Ubiquiti Router Pro,Networking Equipment,Switch,HP,7552.31,5554.21,35.97,291,1,12/14/2023
+181,Lenovo Desktop PC Enterprise,Computers & Laptops,Workstation,Dell,3432.18,2505.57,36.98,164,1,1/29/2021
+182,Ubiquiti Switch Enterprise,Networking Equipment,Switch,Cisco,12823.3,9679.77,32.48,467,1,3/14/2020
+183,LG System X Pro,Mobile Devices,Device A,LG,1923.12,1532.19,25.51,409,1,12/20/2023
+184,Panasonic Device A Business,Audio Visual,Device B,Sony,1050.83,832.47,26.23,78,1,2/25/2020
+185,TP-Link Switch Business,Networking Equipment,Firewall,HP,12527.48,9148.89,36.93,474,1,3/30/2023
+186,Bosch IP Camera Pro,Security Systems,NVR System,Dahua,2807.22,1887.63,48.72,416,1,1/1/2021
+187,Dell Desktop PC Standard,Computers & Laptops,Workstation,Lenovo,3467.74,2576.77,34.58,342,1,1/3/2021
+188,ASUS Desktop PC Pro,Computers & Laptops,Desktop PC,Lenovo,5795.63,4261.38,36,404,1,3/12/2022
+189,LG System X Enterprise,Printers & Scanners,Device A,Sony,855.24,611.85,39.78,145,1,9/17/2020
+190,HP Access Point Enterprise,Networking Equipment,Router,TP-Link,3544.42,2659.89,33.25,241,1,12/17/2021
+191,HP Desktop PC Standard,Computers & Laptops,Workstation,ASUS,4194.96,2570.76,63.18,453,1,7/17/2022
+192,TP-Link Switch Business,Networking Equipment,Firewall,TP-Link,4290.26,2707.58,58.45,126,1,10/21/2020
+193,Bosch Alarm System Business,Security Systems,Alarm System,Hikvision,1056.21,770.56,37.07,136,1,8/18/2022
+194,HP Switch Enterprise,Networking Equipment,Access Point,HP,3400.77,2139.97,58.92,276,1,4/28/2020
+195,TP-Link Switch Business,Networking Equipment,Access Point,TP-Link,979.73,664.51,47.44,302,1,11/25/2023
+196,Dell Workstation Business,Computers & Laptops,Business Laptop,Dell,4405.09,3170.5,38.94,33,1,1/18/2022
+197,Cisco Firewall Standard,Networking Equipment,Firewall,HP,4225.33,3012.91,40.24,249,1,2/5/2021
+198,Hikvision Alarm System Business,Security Systems,Alarm System,Bosch,2056.45,1496.82,37.39,27,1,11/16/2023
+199,Panasonic Unit Y Standard,Mobile Devices,System X,Panasonic,2946.43,2304.74,27.84,77,1,6/29/2022
+200,Ubiquiti Firewall Standard,Networking Equipment,Router,HP,3820.01,2753.45,38.74,138,1,5/13/2021
